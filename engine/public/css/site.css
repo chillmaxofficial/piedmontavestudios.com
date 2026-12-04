@@ -293,3 +293,27 @@ body:not(.reader) .empty-note { color: #9aa3ad; }
 .about-side { background: #0d1014; border: 1px solid #2a313a; color: #e6e6e6; }
 .about-side a { color: var(--gold); }
 body:not(.reader) .site-footer { background: rgba(0,0,0,.85); border-top: 1px solid #262d36; }
+
+/* Logo lettering: stretched wide and low, like the reference title lettering.
+   --logo-wide widens the letters, --logo-flat lowers them (1 = unchanged). */
+.logo-text {
+  --logo-wide: 1.18;
+  --logo-flat: .84;
+  display: inline-block;
+  transform: scale(var(--logo-wide), var(--logo-flat));
+  transform-origin: left center;
+  margin-right: calc((var(--logo-wide) - 1) * 14.4em); /* keeps the menu from overlapping the wider text */
+  letter-spacing: .02em;
+}
+@media (max-width: 1160px) { .site-header .logo-text { font-size: 19px; } }
+@media (max-width: 1060px) { .site-header .logo-text { font-size: 16px; } }
+@media (max-width: 920px)  { .site-header .logo-text { font-size: 19px; } }
+@media (max-width: 600px)  { .site-header .logo-text { font-size: 13px; } }
+@media (max-width: 360px)  { .site-header .logo-text { font-size: 11px; } }
+@media (max-width: 1360px) { .sh-reader { display: none; } .site-header .logo-text { font-size: 20px; } }
+@media (max-width: 1160px) { .site-header .logo-text { font-size: 18px; } }
+@media (max-width: 1060px) { .site-header .logo-text { font-size: 16px; } }
+@media (max-width: 1000px) { .site-header .logo-text { font-size: 14px; } }
+@media (max-width: 920px)  { .site-header .logo-text { font-size: 19px; } }
+@media (max-width: 600px)  { .site-header .logo-text { font-size: 13px; } }
+@media (max-width: 360px)  { .site-header .logo-text { font-size: 10px; } }
