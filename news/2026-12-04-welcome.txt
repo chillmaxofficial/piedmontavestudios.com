@@ -1,0 +1,5 @@
+title: Welcome to the new site!
+
+This is a sample news post. Make a new text file in the "news" folder to post an update. Start the file name with the date, like 2026-12-04-my-post.txt.
+
+The first line can be "title: Your Title". Everything after the blank line is the post.

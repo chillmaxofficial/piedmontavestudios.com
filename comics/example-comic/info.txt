@@ -1,0 +1,9 @@
+title: Example Comic
+creator: Piedmontave
+status: Ongoing
+genre: Adventure, Comedy
+started: 2026-10-01
+
+This is a SAMPLE comic so you can see how the site works. Delete this whole "example-comic" folder when you add your own.
+
+Describe your comic here. Blank lines make new paragraphs.

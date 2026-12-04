@@ -1,0 +1,3 @@
+date: 2026-10-01
+
+Chapter descriptions are optional. This one shows on the first page of the chapter.

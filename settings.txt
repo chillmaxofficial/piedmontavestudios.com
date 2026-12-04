@@ -1,0 +1,21 @@
+logo-first-word: PIEDMONTAVE
+logo-second-word: STUDIOS
+logo-tagline:
+site-title: Piedmontave Studios
+site-description: Original webcomics from Piedmontave Studios. New pages every week.
+creator-name: Piedmontave
+announcement: Welcome to the all-new Piedmontave Studios! Read all about it in the News.
+announcement-link: news.html
+website-address: https://your-site-name.netlify.app
+footer-text:
+link: Instagram | https://instagram.com/
+link: YouTube | https://youtube.com/
+
+HOW THIS FILE WORKS
+Each line above is "setting: value". Change the value after the colon, keep the name before it.
+- logo-tagline: optional small line under the logo (leave blank for none)
+- announcement: the colored strip under the top bar on the homepage (blank = hidden)
+- website-address: your real address once it's online (used by the Subscribe / RSS feed)
+- footer-text: blank = "© year Site Title. All rights reserved."
+- link: add as many as you like, "Label | https://address"
+Everything below the first blank line (like this text) is ignored.

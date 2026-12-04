@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+<link rel="alternate" type="application/rss+xml" title="{{site-title}}" href="feed.xml">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Besley:wght@400;800&family=Montserrat:wght@400;500;600;700;800;900&display=swap">
+<link rel="stylesheet" href="css/site.css?v={{v}}">
+<title>{{site-title}}</title>
+<meta name="description" content="{{site-description}}">
+</head>
+<body class="home">
+{{header}}
+<div class="strip" id="strip" hidden></div>
+<div class="continue-bar" id="continue" hidden></div>
+<main>
+  <section class="hero" id="hero" aria-label="Featured"></section>
+
+  <section class="section">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>Chapters</h2>
+        <label class="select-wrap"><span class="visually-hidden">Sort chapters</span>
+          <select id="ch-sort"><option value="new">Newest</option><option value="old">Oldest</option></select>
+        </label>
+      </div>
+      <div class="carousel">
+        <div class="ep-grid" id="ch-grid"></div>
+        <button class="arrow prev" id="ch-prev" aria-label="Previous"></button>
+        <button class="arrow next" id="ch-next" aria-label="Next"></button>
+      </div>
+    </div>
+  </section>
+
+  <section class="section alt">
+    <div class="wrap">
+      <div class="sec-head"><h2>Latest Pages</h2><a class="more" href="read.html?view=archive">Full archive &rsaquo;</a></div>
+      <div class="ep-grid" id="latest-grid"></div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap">
+      <div class="sec-head"><h2>Comics</h2><a class="more" href="read.html?view=comics">All comics &rsaquo;</a></div>
+      <div class="series-grid" id="series-grid"></div>
+    </div>
+  </section>
+
+  <section class="section alt" id="news-sec" hidden>
+    <div class="wrap">
+      <div class="sec-head"><h2>News</h2><a class="more" href="news.html">All news &rsaquo;</a></div>
+      <div class="news-grid" id="news-grid"></div>
+    </div>
+  </section>
+</main>
+{{footer}}
+<script src="data/site-data.js?v={{v}}"></script>
+<script src="js/common.js?v={{v}}"></script>
+<script src="js/home.js?v={{v}}"></script>
+</body>
+</html>

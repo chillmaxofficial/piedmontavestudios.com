@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+<link rel="alternate" type="application/rss+xml" title="{{site-title}}" href="feed.xml">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Besley:wght@400;800&family=Montserrat:wght@400;500;600;700;800;900&display=swap">
+<link rel="stylesheet" href="css/site.css?v={{v}}">
+<link rel="stylesheet" href="css/reader.css?v={{v}}">
+<title>Read — {{site-title}}</title>
+</head>
+<body class="reader">
+{{header}}
+<div class="r-topbar">
+  <a class="bevel" href="index.html"><i>&#9664;</i><span>Back Home</span></a>
+  <a class="r-badge" href="index.html" aria-label="Home"><img src="img/icon.svg" alt=""></a>
+  <a class="bevel" href="read.html?view=comics"><span>All Comics</span><i>&#9654;</i></a>
+</div>
+<div class="channel">
+  <div class="ch-top">
+    <div class="ch-banner" id="banner"></div>
+    <div class="ch-bar" id="bar"></div>
+    <div class="ch-main" id="main"></div>
+  </div>
+  <div class="ch-lower" id="lower"></div>
+</div>
+{{footer}}
+<script src="data/site-data.js?v={{v}}"></script>
+<script src="js/common.js?v={{v}}"></script>
+<script src="js/reader.js?v={{v}}"></script>
+</body>
+</html>

@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+<link rel="alternate" type="application/rss+xml" title="{{site-title}}" href="feed.xml">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Besley:wght@400;800&family=Montserrat:wght@400;500;600;700;800;900&display=swap">
+<link rel="stylesheet" href="css/site.css?v={{v}}">
+<title>About — {{site-title}}</title>
+</head>
+<body>
+{{header}}
+<div class="page-hero"><div class="wrap"><h1>About</h1><p>{{site-description}}</p></div></div>
+<main class="section"><div class="wrap about-grid">
+  <div class="prose" id="about-text"></div>
+  <aside class="about-side" id="about-side"></aside>
+</div></main>
+{{footer}}
+<script src="data/site-data.js?v={{v}}"></script>
+<script src="js/common.js?v={{v}}"></script>
+<script src="js/pages.js?v={{v}}"></script>
+</body>
+</html>

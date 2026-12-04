@@ -1,0 +1,35 @@
+<header class="site-header">
+  <div class="sh-inner">
+    <a class="logo" href="index.html" aria-label="{{site-title}} home">
+      <img class="logo-icon" src="img/icon.svg" alt="">
+      <span class="logo-words"><span class="logo-text"><span class="lt-a">{{name1}}</span> <span class="lt-b">{{name2}}</span></span>{{tagline}}</span>
+    </a>
+    <button class="nav-toggle" aria-label="Menu" aria-expanded="false"><span></span><span></span><span></span></button>
+    <nav class="main-nav" aria-label="Main">
+      <a href="index.html" data-nav="home">Home</a>
+      <a href="read.html?view=comics" data-nav="comics">Comics</a>
+      <a href="read.html?latest=1" data-nav="latest">Latest Page</a>
+      <a href="read.html?view=archive" data-nav="archive">Archive</a>
+      <a href="news.html" data-nav="news">News</a>
+      <a href="about.html" data-nav="about">About</a>
+    </nav>
+    <div class="sh-tools">
+      <button class="tool-btn search-btn" aria-label="Search" aria-expanded="false">
+        <svg viewBox="0 0 24 24" width="30" height="30"><circle cx="10" cy="10" r="6.5" fill="none" stroke="currentColor" stroke-width="3"/><path d="M15 15l6 6" stroke="currentColor" stroke-width="3.4" stroke-linecap="round"/></svg>
+      </button>
+      <button class="tool-btn shelf-btn" aria-label="Your saved pages" aria-expanded="false">
+        <span class="shelf-count">0</span>
+        <svg viewBox="0 0 24 24" width="30" height="26"><path d="M2 3l5 3-5 3z" fill="currentColor"/><rect x="9" y="4" width="13" height="3" rx="1" fill="currentColor"/><rect x="2" y="11" width="20" height="3" rx="1" fill="currentColor"/><rect x="2" y="18" width="20" height="3" rx="1" fill="currentColor"/></svg>
+      </button>
+      <div class="sh-reader">
+        <span class="sh-reader-top">Reader</span>
+        <span class="sh-reader-bottom">Your saved pages</span>
+      </div>
+    </div>
+  </div>
+  <form class="search-drop" action="read.html" method="get" role="search">
+    <input type="search" name="q" placeholder="Search pages, chapters and comics…" aria-label="Search">
+    <button type="submit">Search</button>
+  </form>
+  <div class="shelf-drop" hidden></div>
+</header>
